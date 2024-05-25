@@ -2,7 +2,7 @@
 
 ```typescript
 interface ObjectSchema {
-    type: "boolean"
+    type: "object"
     required?: boolean | SchemaVariable
     use$?: boolean
     matchProperties?: {
