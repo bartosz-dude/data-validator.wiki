@@ -5,18 +5,17 @@ interface NumberSchema {
     required?: boolean
     use$?: boolean
     $?: string
-    match?: RegExp | string | string[] | SchemaVariable
-    length?:
-        | number
-        | SchemaVariable
-        | (number | SchemaVariable)[]
-        | {
-            min?: number | SchemaVariable
-            max?: number | SchemaVariable
-          }
-        | {
-            min?: number | SchemaVariable
-            max?: number | SchemaVariable
-          }[]
+    match?:
+       | number
+       | (number | SchemaVariable)[]
+       | SchemaVariable
+       | {
+         min?: number | SchemaVariable
+         max?: number | SchemaVariable
+         }
+       | {
+         min?: number | SchemaVariable
+         max?: number | SchemaVariable
+         }[]
 }
 ```
