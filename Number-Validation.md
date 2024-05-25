@@ -1,7 +1,7 @@
 ## Interface
 ```typescript
 interface NumberSchema {
-    type: "string"
+    type: "number"
     required?: boolean
     use$?: boolean
     $?: string
