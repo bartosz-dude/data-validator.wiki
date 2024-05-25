@@ -1,5 +1,3 @@
-# Number validation
-
 ## Interface
 ```typescript
 interface NumberSchema {
