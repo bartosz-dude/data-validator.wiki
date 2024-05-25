@@ -8,9 +8,17 @@ Any data type that has `$` property can be used as a schema variable. Setting st
 
 Variable must be declared before being used. It can't be used in the same data type schema as it's declared, because it is being assigned after the validation.
 
+Schema variables can be overwritten.
+
 Variable defined with `$: "example"` is accessible via `prop: "$example"`.
 
 To be able to use schema variable as the value you need to to set `use$` to `true`. Otherwise it will throw a `SchemaError`.
+
+## Errors
+
+* `SchemaError` - when `use$` is `false`, but there is a property which uses a schema variable. Also when using mixed number and range values in a single array as a value
+* `ReferenceError` - using a schema variable before assignment
+* `VariableValueError` - using wrong value type of a schema variable as a value
 
 ## Example
 
