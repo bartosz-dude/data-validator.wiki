@@ -1,6 +1,6 @@
 # ToC
 * [Home](home)
-* [Schema variables](schema_variables)
+* [Schema variables](Schema-Variables)
 * [Typescript](typescript)
 
 ## Data types
