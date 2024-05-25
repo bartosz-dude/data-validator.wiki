@@ -1,1 +1,4 @@
-# Data types
+# ToC
+* [Home](home)
+* Data types
+  * [number](number)
