@@ -5,7 +5,7 @@
 
 ## Data types
   * [string](String Validation)
-  * [number](Number Validation)
+  * [number](Number-Validation)
   * [bigint](Bigint Validation)
   * [integer](Integer Validation)
   * [float](Float Validation)
