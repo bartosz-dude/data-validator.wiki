@@ -1,9 +1,9 @@
 ## Interface
 
 ```typescript
-interface NumberSchema {
-    type: "number"
-    required?: boolean
+interface StringSchema {
+    type: "string"
+    required?: boolean | SchemaVariable
     use$?: boolean
     $?: string
     match?: RegExp | string | string[] | SchemaVariable
