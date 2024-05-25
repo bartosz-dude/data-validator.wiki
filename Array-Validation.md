@@ -5,6 +5,7 @@ interface ArraySchema {
     type: "boolean"
     required?: boolean | SchemaVariable
     use$?: boolean
+    $?: string
     match?: (TypeSchema | TypeSchema[])[]
     matchOneOf?: (TypeSchema | TypeSchema[])[][]
     contains?: (TypeSchema & {
