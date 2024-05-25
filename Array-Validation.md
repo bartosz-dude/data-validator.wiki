@@ -2,7 +2,7 @@
 
 ```typescript
 interface ArraySchema {
-    type: "boolean"
+    type: "array"
     required?: boolean | SchemaVariable
     use$?: boolean
     $?: string
