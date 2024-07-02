@@ -2,6 +2,31 @@
 
 To validate a value you call `validate()` where first value is the target you want to validate, second is the validation schema and third are optional settings. When the target satisfies the schema, `validate()` will return true and when it doesn't it will throw an error (or false, depending on settings).
 
+This will return true
+
+```typescript
+validate(
+  "sample text",
+  {
+    type: "string",
+    required: true,
+    match: "sample text"
+  }
+)
+```
+
+This will throw an error
+```typescript
+validate(
+  "sample text 2",
+  {
+    type: "string",
+    required: true,
+    match: "sample text"
+  }
+)
+```
+
 ## Error handling
 
 `validate()` throws three types of errors `TypeValidationError`, `SchemaError` and `DynamicSchemaError`. Each of them contains a `cause` property which contains extra details showing where and the error happened. You would catch them more or less like this
@@ -51,30 +76,4 @@ You can also use [[custom validators|Dynamic Schema#Custom validators]].
 
 Read more detailed usage in the [[Dynamic Schema]] page.
 
-## Examples
-
-This will return true
-
-```typescript
-validate(
-  "sample text",
-  {
-    type: "string",
-    required: true,
-    match: "sample text"
-  }
-)
-```
-
-This will throw an error
-```typescript
-validate(
-  "sample text 2",
-  {
-    type: "string",
-    required: true,
-    match: "sample text"
-  }
-)
-```
 
