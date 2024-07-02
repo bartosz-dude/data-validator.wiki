@@ -68,7 +68,7 @@ validate({
          required: true,
          $: "rows"
       },
-         columns: {
+      columns: {
          type: "number",
          required: true,
          $: "columns"
