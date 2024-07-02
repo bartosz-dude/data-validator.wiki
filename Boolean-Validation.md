@@ -10,10 +10,10 @@
 
 ```typescript
 interface BooleanSchema {
-    type: "boolean"
-    required?: boolean | SchemaVariable
-    use$?: boolean
-    $?: string
-    match?: boolean | SchemaVariable
+  type: "boolean"
+  required?: boolean | SchemaVariable
+  use$?: boolean
+  $?: string
+  match?: boolean | SchemaVariable
 }
 ```
