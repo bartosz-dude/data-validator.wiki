@@ -1,10 +1,3 @@
-## Errors
-
-* `type` - `TypeValidationError`
-* `required` - `RequiredError`
-* `match` - `ValueError`
-* `length` - `LengthError`
-
 ## Interface
 
 ```typescript
