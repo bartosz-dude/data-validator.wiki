@@ -3,7 +3,7 @@
 * [Home](home)
 * [Basic usage](Basic-Usage)
 * [Schema variables](Schema-Variables)
-* [Typescript](typescript)
+* [Typescript](Typescript)
 
 ## Data types
   * [string](String-Validation)
