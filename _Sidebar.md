@@ -1,7 +1,7 @@
 # ToC
 ## General
 * [Home](home)
-* [Basic usage](Basic Usage)
+* [Basic usage](Basic_Usage)
 * [Schema variables](Schema-Variables)
 * [Typescript](typescript)
 
