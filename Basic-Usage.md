@@ -29,7 +29,7 @@ validate(
 
 ## Error handling
 
-`validate()` throws three types of errors `TypeValidationError`, `SchemaError` and `DynamicSchemaError`. Each of them contains a `cause` property which contains extra details showing where and the error happened. You would catch them more or less like this
+`validate()` throws three types of errors `TypeValidationError`, `SchemaError` and `DynamicSchemaError`. Each of them contains a `cause` property which contains extra details showing where the error happened. You would catch them more or less like this
 
 ```typescript
 try {
