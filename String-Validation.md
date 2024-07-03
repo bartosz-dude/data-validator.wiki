@@ -5,7 +5,7 @@
 * `use$` must be `true` to use [[schema variables|Dynamic-Schema#Schema-variables]] in this schema, otherwise `DynamicSchemaError` will be thrown.
 * `$` name for the [[schema variable|Dynamic-Schema#Schema-variables]] that will use target of this schema as a value.
 * `match` value which the target string must match. [[Schema variable|Dynamic-Schema#Schema-variables]] can be either `string` or `string[]`.
-* `length` exact or a range number of the length of the target string. [[Schema variable|Dynamic-Schema#Schema-variables]] can only be a `number`.
+* `length` exact or a range number of the length of the target string. [[Schema variable|Dynamic-Schema#Schema-variables]] can be a `number` or `number[]`. In ranges it can only be `number`.
 
 ## Interface
 
