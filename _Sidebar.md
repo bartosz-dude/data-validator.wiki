@@ -1,7 +1,7 @@
 ## General
 * [Home](home)
 * [Basic usage](Basic-Usage)
-* [Dynamic Schema](Dynamic Schema)
+* [Dynamic Schema](Dynamic-Schema)
 * [Schema variables](Schema-Variables)
 * [Typescript](Typescript)
 
