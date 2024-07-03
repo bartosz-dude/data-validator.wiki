@@ -1,4 +1,3 @@
-# ToC
 ## General
 * [Home](home)
 * [Basic usage](Basic-Usage)
