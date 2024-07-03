@@ -2,7 +2,7 @@ Welcome to the data-validator wiki!
 
 Here you can learn how to fully use it.
 
-I recommend to to start at [[Basic Usage]] to familiarize yourself with data-validator.
+If you are new I recommend to start at [[Basic Usage]] to familiarize yourself with data-validator.
 
 ***
 
