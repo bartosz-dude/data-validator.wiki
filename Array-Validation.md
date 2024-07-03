@@ -10,6 +10,7 @@
 * `contains` checks if the target array contains (by default) at least one element matching given schema. It always must be required, if not it's skipped. if it were `false` it would kinda pointless.
   * `amount` exact or a range number of how many this schema must match in the target array. [[Schema variable|Dynamic-Schema#Schema-variables]] can be a `number` or `number[]`. In ranges it can only be `number`.
 * `length` exact or a range number of the length of the target array. [[Schema variable|Dynamic-Schema#Schema-variables]] can be a `number` or `number[]`. In ranges it can only be `number`.
+* `customValidator` calls a function defined in the `validate()` options under `customVariables`. [[Schema variable|Dynamic-Schema#Schema-variables]] must be a [[CustomValidator|Dynamic-Schema#Custom-validator]].
 
 ## Interface
 
@@ -35,6 +36,7 @@ interface ArraySchema {
           min?: number | SchemaVariable
           max?: number | SchemaVariable
         }[]
+  customValidator?: SchemaVariable | SchemaVariable[]
 }
 
 type Contains = TypeSchema & {
