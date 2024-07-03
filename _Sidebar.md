@@ -5,7 +5,7 @@
 * [Schema variables](Schema-Variables)
 * [Typescript](Typescript)
 
-## Data types
+## Validation types
   * [string](String-Validation)
   * [number](Number-Validation)
   * [bigint](Bigint-Validation)
