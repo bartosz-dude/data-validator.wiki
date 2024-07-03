@@ -3,7 +3,7 @@ I think this one is kinda pointless, if you have a use case for this I would lik
 ## Properties
 
 * `type` which type of value this schema is. In this case it must be `"undefined"`.
-* `required` When `true` target can only be `undefined`, but when `false` it can be any type.
+* `required` when `true` target can only be `undefined`, but when `false` it can be any type.
 * `use$` must be `true` to use [[schema variables|Dynamic-Schema#Schema-variables]] in this schema, otherwise `DynamicSchemaError` will be thrown.
 
 ## Interface
