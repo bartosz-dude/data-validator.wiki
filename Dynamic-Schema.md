@@ -74,4 +74,8 @@ Also note that `$yPos` would not be accessible in the `x` schema, because it was
 
 ## Custom validator
 
-If you need special validation you can declare a custom validator function and use it in a schema. You do it by declaring a `CustomValidator` under `customVariables` in the `validate()` options. 
+If you need special validation you can declare a custom validator function and use it in a schema. You do it by declaring a `CustomValidator` under `customVariables` in the `validate()` options. Then you can use it the same way as schema variable as in `customValidator` property available in schemas.
+
+`CustomValidator` has two arguments, first being the target of a schema where it's used, second is the `DynamicSchema` object which you can use do read and write dynamic schema variables. By default the target type is any, but you can set it the type where you will be using it, because `customValidator` property is called as last (but before setting schema variable).
+
+When a target doesn't pass your custom validator, it must throw `CustomValidatorError`. It will then be converted to `TypeValidationError` with the extra information about the error.
