@@ -94,7 +94,7 @@ Only these arrays would be valid
 
 ## `matchOneOf`
 
-This is basically a [[schema union|Basic-Usage#schema-unions]] of `match` property. Doing this in separate properties makes it easier to code.
+This is basically a [[schema union|Basic-Usage#schema-unions]] of `match` property. Doing this in separate properties made it easier to code.
 
 If given `matchOneOf` like this
 
