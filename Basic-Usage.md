@@ -68,7 +68,7 @@ validate(
 
 ## Dynamic schema
 
-You can some some types of values from the target as part of the schema. You create a schema variable by defining a name for the value in `$: <name>` property. Then you can use it in other properties with `$<name>`. To be able to use them you need to set `use$` to `true`.
+You can some some types of values from the target as part of the schema. You create a schema variable by defining a name for the value via `$: <name>` property. Then you can use it in other properties with `$<name>`. To be able to use them you need to set `use$` to `true`.
 
 When schema variable type is mismatched from expected schema type `DynamicSchemaError` will be thrown.
 
